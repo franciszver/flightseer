@@ -1,0 +1,25 @@
+{
+  "name": "@flightseer/infrastructure",
+  "version": "1.0.0",
+  "description": "AWS CDK infrastructure for FlightSeer",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "cdk": "cdk",
+    "deploy": "cdk deploy --all",
+    "destroy": "cdk destroy --all",
+    "synth": "cdk synth",
+    "bootstrap": "cdk bootstrap"
+  },
+  "dependencies": {
+    "@flightseer/shared": "^1.0.0",
+    "aws-cdk-lib": "^2.120.0",
+    "constructs": "^10.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.5",
+    "aws-cdk": "^2.120.0",
+    "esbuild": "^0.25.12",
+    "typescript": "^5.3.3"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "name": "flightseer",
+  "version": "1.0.0",
+  "description": "AI-powered flight scheduling conflict detection with weather monitoring and TFR integration",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend",
+    "infrastructure",
+    "shared"
+  ],
+  "scripts": {
+    "install:all": "npm install && npm install --workspace=frontend && npm install --workspace=backend && npm install --workspace=infrastructure && npm install --workspace=shared",
+    "dev:frontend": "npm run dev --workspace=frontend",
+    "dev:backend": "npm run dev --workspace=backend",
+    "build:frontend": "npm run build --workspace=frontend",
+    "build:backend": "npm run build --workspace=backend",
+    "build:all": "npm run build --workspace=shared && npm run build --workspace=backend && npm run build --workspace=frontend",
+    "deploy:infra": "npm run deploy --workspace=infrastructure",
+    "seed:db": "npm run seed --workspace=backend",
+    "lint": "eslint . --ext .ts,.tsx",
+    "format": "prettier --write \"**/*.{ts,tsx,json,md}\"",
+    "setup:env": "powershell -ExecutionPolicy Bypass -File ./scripts/setup-env.ps1",
+    "check:env": "powershell -ExecutionPolicy Bypass -File ./scripts/check-env.ps1"
+  },
+  "devDependencies": {
+    "@aws-sdk/client-cognito-identity-provider": "^3.927.0",
+    "@typescript-eslint/eslint-plugin": "^6.21.0",
+    "@typescript-eslint/parser": "^6.21.0",
+    "eslint": "^8.56.0",
+    "eslint-config-prettier": "^9.1.0",
+    "eslint-plugin-react": "^7.33.2",
+    "eslint-plugin-react-hooks": "^4.6.0",
+    "prettier": "^3.2.5",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "extends": "../tsconfig.json",
+  "compilerOptions": {
+    "outDir": "./cdk.out",
+    "rootDir": "./lib",
+    "target": "ES2020",
+    "lib": ["ES2020"],
+    "module": "commonjs"
+  },
+  "include": ["lib/**/*", "bin/**/*"],
+  "exclude": ["node_modules", "cdk.out"]
+}
+
